@@ -1,0 +1,9 @@
+
+
+
+#
+DOMAIN-SUFFIX,lemon8-app.com,PROXY
+DOMAIN-KEYWORD,lemon8,PROXY
+FINAL,DIRECT
+
+
